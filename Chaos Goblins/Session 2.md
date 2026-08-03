@@ -1,10 +1,10 @@
 May 22, 2026
 
-- Lucas (Fizzhook, Artificer)
+- Lucas (Fizzhook)
     - “Goblin, Artificer, Rotfinger Pride! / Catching Trice with a Grease Slip’n’Slide!”
-- Bob (HakenGobble, Fighter)
-- Tom (Cheese, Warlock)
-- Chad (Brock Lee, Monk)
+- Bob (HakenGobble)
+- Tom (Cheese)
+- Chad (Brock Lee)
 
 The party is sent out to find more shinies! They travel out towards the town of Harrowden, where they come across an area filled with tar pits. Seeing a dead arm holding a bag of gems, HakenGobble ties a grappling hook around Brock Lee and throws Brock into the tar pit to grab the gems, but the party gets ambushed by Mud Mephits and Gray Oozes.
 

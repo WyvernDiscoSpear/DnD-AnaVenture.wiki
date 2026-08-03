@@ -2,10 +2,10 @@ May 8, 2026
 
 Players:
 
-- Lucas (Fizzhook, Artificer)
-- Bob (HakenGobble, Fighter)
-- Tom (Cheese, Warlock)
-- Josue (Kha Ching, Wizard)
+- Lucas (Fizzhook)
+- Bob (HakenGobble)
+- Tom (Cheese)
+- Josue (Kha Ching)
 
 The party is part of the Rotfinger Clan, a group of goblins.
 

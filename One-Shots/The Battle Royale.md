@@ -1,5 +1,3 @@
-Session 2: The Battle Royale
-
 Date: March 27, 2026
 
 GM: Britny

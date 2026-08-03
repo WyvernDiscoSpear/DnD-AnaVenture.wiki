@@ -11,6 +11,8 @@ This wiki is intended to be used with [Obsidian](https://obsidian.md/). Check ou
 2. [[The Battle Royale]]
 3. [[One-Shots/Session 3|Session 3]]
 4. [[The Hunt for the Vugdhur]]
+5. [[Heist at the Ikean Kingdom]]
+	1. [[Session -1 and 0]]
 
 # Chaos Goblins!!
 

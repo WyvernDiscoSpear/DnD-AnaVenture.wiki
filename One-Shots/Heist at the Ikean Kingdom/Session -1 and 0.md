@@ -40,6 +40,8 @@ You can create a "traditional" D&D character, or you can re-flavor your characte
 
 Want to re-flavor your species too? Go ham!
 
+- An awakened NYC Rat
+	- [Kugrash](https://dimension20.fandom.com/wiki/Kugrash) from _Dimension 20_
 - Enraged Canadian Goose with a handgun
 	- Ranger Halfling with a crossbow
 - McDonald's Grimace

@@ -1,0 +1,15 @@
+# Heist at the Ikean Kingdom
+
+GM: Lucas
+
+[Campaign on DND Beyond](https://www.dndbeyond.com/campaigns/join/79899561950799963)
+
+[[Ikean Session -1 and 0]]
+
+## Players
+
+- Britny: [[Fin Diesel]], Monk
+- Bob: [[Bob (Top Gun Maverick)]], Rogue
+
+## Session Notes
+- [[Ikean Session 1]]

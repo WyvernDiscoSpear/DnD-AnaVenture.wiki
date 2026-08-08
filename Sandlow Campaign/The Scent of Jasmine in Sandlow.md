@@ -4,7 +4,7 @@ GM: Tom
 
 Players:
 
-- Britny (T’Leth - Bard)
+- Britny (T'Leth - Bard)
 - Lucas (Alacar - Wizard)
 - Josue (Darius - Cleric)
 - Chad (Finnigan - Rogue)

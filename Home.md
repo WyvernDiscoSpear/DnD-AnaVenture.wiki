@@ -1,9 +1,9 @@
 ![[andreas-rocha-risingstones01.jpg]]
 _Artwork by [Andreas Rocha](https://andreasrocha.artstation.com/projects)._
 
-New to D&D? Checkout the [[Basics|Basic Rules you need to get started]].
+New to D&D? Checkout the D&D [[Basics]] you need to get started.
 
-This wiki is intended to be used with [Obsidian](https://obsidian.md/). Check out this [YouTube Short](https://www.youtube.com/shorts/x30jWxcCoiE) on how it works for D&D, and this longer [YouTube Tutorial](https://www.youtube.com/watch?v=VmIh7EjrdIk) that goes into more detail.
+This wiki is intended to be used with [Obsidian](https://obsidian.md/), and not all pages may render properly on the GitHub Wiki. Check out this [YouTube Short](https://www.youtube.com/shorts/x30jWxcCoiE) on how Obsidian works for D&D, and this longer [YouTube Tutorial](https://www.youtube.com/watch?v=VmIh7EjrdIk) that goes into more detail.
 
 # One-Shots
 

@@ -9,7 +9,7 @@
 ## Allies
 Best friend: Bulba. She and Fizzhook are childhood friends and are both Artificers. 
 
-Cousin: [[Grishnak]]. Deceased. Killed by an [[The Hunt for the Vugdhur|arrow ambush by a band of adventurers]].
+Cousin: [[Grishnak]]. Deceased. Killed by an arrow ambush by a band of adventurers (See [[The Hunt for the Vugdhur]]).
 
 Part of the [[Rotfinger Clan]].
 

@@ -18,4 +18,4 @@ After struggling to communicate with the ants, they find out that the ants and d
 
 The party fights off an ambush in the dwarven war room, and then manage to sneak attack the goblin leader, Grishnak, (an inventor wielding an office-supplies-firing junk launcher) filing him with arrows and defeating him in one go.
 
-Druthak Two-Knife grabs the goblin leader's bandana and manages to scare off the invading army. The party loots the enemy warcamp, finding a bronze and blue rod that called out to them, requesting the party to [[Ikean Session Prep|return the artifact to the "true heir of the Ikean Empire"]].
+Druthak Two-Knife grabs the goblin leader's bandana and manages to scare off the invading army. The party loots the enemy warcamp, finding a bronze and blue rod that called out to them, requesting the party to return the artifact to the "true heir of the Ikean Empire" (See [[Ikean Session 1]]).

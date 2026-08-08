@@ -8,11 +8,11 @@ Example: “2d6”
 
 Example: “3d4+5”
 
-- Roll 3d4, and then add 5
+- Roll 3 four-sided dice, and then add 5
 
 ## Common phrases
 
-- “Nat 20”/”Natural 20”: the value on the die is a 20, before you add any bonuses. This is exciting because during combat, a natural 20 hits the enemy!
+- “Nat 20”/”Natural 20”: the value on the die is a 20, before you add any bonuses. This is exciting because during combat, a natural 20 always hits the enemy!
 - “Nat 1”/”Natural 1”: the value on the die is a 1, before you add any bonuses. A natural 1 always misses the enemy.
 - “Unnatural 20”/”Dirty 20”: the total value of your roll plus your bonuses was 20. This is to clarify that you didn’t roll a Natural 20.
 - “15 on the die”: the value that your rolled on the die is 15, and you haven’t added any bonuses yet.
@@ -20,9 +20,8 @@ Example: “3d4+5”
 
 # Roll with Advantage/Disadvantage
 
-advantage - Roll your d20 twice and use the higher result
-
-disadvantage - Roll your d20 twice and use the lower result
+- "advantage" - Roll your d20 twice and use the higher result
+- "disadvantage" - Roll your d20 twice and use the lower result
 
 # Skill Checks
 
@@ -71,7 +70,7 @@ You can also attack with a weapon in your off-hand, as a Bonus Action.
 
 ### Reaction
 
-Most of the time, you won’t use this. You don’t use this during your turn - you declare that you’re using your ‘reaction’ during someone else’s turn.
+Most of the time, you won’t use this. You don’t use this during your turn - you declare that you’re using your "reaction" during someone else’s turn.
 
 Examples of when you might use it are:
 
@@ -120,7 +119,7 @@ An exception: If you’re making an attack with your off-hand weapon as a bonus 
 
 ## Caveat for off-hand attacks (Ignore this for beginners)
 
-_Further explanation on why we don’t add the “+3”.  - it’s a reminder for me on where im getting this number calculations from. An attack = damage dice + str modifier (or dex if it’s finess) + any magical bonuses. But for off-hand attacks, we don’t add the str/dex modifier. (Is there a fighting style that allows you to add the modifier?) Technically you’d subtract the str/dex modifier from what’s listed on D&D Beyond since we still want to keep any +1/+2 from magic weapons, but that’s too much to explain for a basic rules primer, and they probably won’t have magic weapons anyway._
+_Further explanation on why we don’t add the “+3”.  - it’s a reminder for me on where im getting this number calculations from. An attack = damage dice + str modifier (or dex if it’s finesse) + any magical bonuses. But for off-hand attacks, we don’t add the str/dex modifier. (Is there a fighting style that allows you to add the modifier?) Technically you’d subtract the str/dex modifier from what’s listed on D&D Beyond since we still want to keep any +1/+2 from magic weapons, but that’s too much to explain for a basic rules primer, and they probably won’t have magic weapons anyway._
 
 ![[roll-your-damage-2.png]]
 # Death Saving Throws

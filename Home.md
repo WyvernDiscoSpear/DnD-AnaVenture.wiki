@@ -11,37 +11,11 @@ This wiki is intended to be used with [Obsidian](https://obsidian.md/), and not 
 2. [[The Battle Royale]]
 3. [[OneShot Session 3]]
 4. [[The Hunt for the Vugdhur]]
-5. [[Heist at the Ikean Kingdom]]
-	1. [[Session -1 and 0]]
+5. [[Ikean Homepage]]
 
-# Chaos Goblins!!
+# Campaigns
 
-GM: Britny
-
-Campaign on D&D Beyond: [Join - Chaos Goblins!! - Campaigns - D&D Beyond](https://www.dndbeyond.com/campaigns/join/77606443947427960)
-
-## Players
-
-- Lucas ([[Fizzhook]], Artificer)
-- Bob ([[HakenGobble]], Fighter)
-- Tom ([[Cheese]], Warlock)
-- Josue ([[Kha Ching]], Wizard)
-- Chad ([[Brock Lee]], Monk)
-- Marco ([[Mizzel]], Barbarian)
-- Paul  (also [[Brock Lee]], Monk)
-
-## Session Notes
-
-1. [[Goblins Session 1]]
-2. [[Goblins Session 2]]
-3. [[Goblins Session 3]]
-4. [[Goblins Session 4]]
-
-# Sandlow Campaign
-
-GM: Tom
-
-## Session Notes
-
-1. [[The Scent of Jasmine in Sandlow]]
-2. 
+1. Chaos Goblins!! 
+	1. [[Goblins Homepage]]
+2. Sandlow Campaign
+	1. [[Sandlow Homepage]]

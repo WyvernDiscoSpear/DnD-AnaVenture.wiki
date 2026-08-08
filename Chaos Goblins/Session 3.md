@@ -14,7 +14,7 @@ Everyone splashed themselves with some magic water to hide themselves from the S
 
 Before they re-entered the Temple sewers, Fizzhook, Brock Lee and HakenGobble desperately tried to use the forge tools they stole in Harrowden to try and take a chip of the marble floor, but could only barely cause a scratch.
 
-On their way back to the Rotfinger Den, they passed a clearing in the woods, which was unfortunately was the location of Grishnak's death, the cousin of Fizzhook. (See [Introductory One-Shots](https://app.notion.com/Introductory-One-Shots-3311c16d65a68079818bf374ff09ec2a?pvs=21), Session 4: Hunt for the Vugdhur). As Fizzhook relyed the tragic tale of his zoologist cousin's brutal murder, a couple of dryads emerged and told them to leave, and the gang took the long way home, but not before hearing the dryads mention to each other that some heroes will return to destroy the Rotfinger Clan.
+On their way back to the Rotfinger Den, they passed a clearing in the woods, which was unfortunately was the location of Grishnak's death, the cousin of Fizzhook. (See [[The Hunt for the Vugdhur]]). As Fizzhook relayed the tragic tale of his zoologist cousin's brutal murder, a couple of dryads emerged and told them to leave, and the gang took the long way home, but not before hearing the dryads mention to each other that some heroes will return to destroy the Rotfinger Clan.
 
 Fizzhook relayed the news of the imminent attack to the Clan leader, while Cheese dumped out the contents of the Backpack of Holding, proudly shows off the doorknob while sitting amongst a pile of gems.
 

@@ -7,7 +7,7 @@ Players:
 - Britny (Luna, Ranger)
 - Bob (Stabby, Rogue)
 - Chad (Anora, Druid)
-- Daniel ()
+- Daniel (Vorgulk)
 - Tom (Druthak Two-Knife, Paladin)
 
 Our players find themselves in a desert town tavern, where they get into an arm wrestling match against another party, winning 2 of 3 matches.

@@ -516,7 +516,7 @@ creature: Crocodile
 --
 
 ![alt text](bugbear-warrior.png)
-![alt text](dire-wolf.png)
+
 ```statblock
 creature: Dire Wolf
 ```

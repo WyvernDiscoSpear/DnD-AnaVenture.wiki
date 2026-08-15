@@ -1,0 +1,3 @@
+#### [Healer’s Kit (5 GP)](https://www.dndbeyond.com/equipment/515-healers-kit)
+
+A Healer’s Kit has ten uses. As a [Utilize](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#UtilizeAction) action, you can expend one of its uses to stabilize an [Unconscious](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#UnconsciousCondition) creature that has 0 Hit Points without needing to make a Wisdom ([Medicine](https://www.dndbeyond.com/sources/dnd/free-rules/playing-the-game#Skills)) check.

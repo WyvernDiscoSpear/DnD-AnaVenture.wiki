@@ -1,0 +1,1 @@
+**The Circle of Grain Merchants** are a group of merchants operating out of [[Sandlow]]. They have been charging a five-times markup on the grain.

@@ -1,0 +1,1 @@
+The **Shadow Bracelet** is an item created by [[Hexgut]] that grants advantage on Stealth checks.

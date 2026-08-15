@@ -1,0 +1,1 @@
+**Vexeroth "Vexor"** is a blue dragon and the boss of the [[Chief Splug]] and the [[Rotfinger Clan]]

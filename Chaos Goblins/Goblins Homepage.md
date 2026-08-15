@@ -20,3 +20,4 @@ Campaign on D&D Beyond: [Join - Chaos Goblins!! - Campaigns - D&D Beyond](https:
 2. [[Goblins Session 2]]
 3. [[Goblins Session 3]]
 4. [[Goblins Session 4]]
+5. [[Goblins Session 5]]

@@ -1,12 +1,12 @@
 May 22, 2026
 
-- Lucas (Fizzhook)
+- Lucas ([[Fizzhook]])
     - "Goblin, Artificer, Rotfinger Pride! / Catching Trice with a Grease Slip'n'Slide!"
-- Bob (HakenGobble)
-- Tom (Cheese)
-- Chad (Brock Lee)
+- Bob ([[HakenGobble]])
+- Tom ([[Cheese]])
+- Chad ([[Brock Lee]])
 
-The party is sent out to find more shinies! They travel out towards the town of Harrowden, where they come across an area filled with tar pits. Seeing a dead arm holding a bag of gems, HakenGobble ties a grappling hook around Brock Lee and throws Brock into the tar pit to grab the gems, but the party gets ambushed by Mud Mephits and Gray Oozes.
+The party is sent out to find more shinies! They travel out towards the town of [[Harrowden]], where they come across an area filled with tar pits. Brock Lee suggests using a tar submarine to cross the tar pits. Seeing a dead arm holding a bag of gems, HakenGobble ties a grappling hook around Brock Lee and throws Brock into the tar pit to grab the gems, but the party gets ambushed by Mud Mephits and Gray Oozes.
 
 After fighting their way out, they arrive at night at Harrowden and begin to look around. Cheese checks in on the tavern, but someone begins to notice him, so Fizzhook tries to distract them from Cheese by casting Disguise Self, walking up to the person and saying "Hello, I am a small human child. Where is the nearest well?" It manages to work and as the drunk man is rethinking his life, Cheese and Fizzhook slip away.
 

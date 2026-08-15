@@ -1,9 +1,9 @@
 June 26, 2026
 
-- Lucas (Fizzhook)
-- Tom (Cheese)
-- Josue (Kha Ching)
-- Marco (Mizzel)
+- Lucas ([[Fizzhook]])
+- Tom ([[Cheese]])
+- Josue ([[Kha Ching]])
+- Marco ([[Mizzel]])
 
 The party makes their way out to the spider's nest to collect webs for traps. They enter a ruined castle that's become the spider's home, and upon seeing spider-victim cocoons, Cheese wanted to hit one or light it on fire, and Fizzhook thought it could be a Pinata. Kha Ching mage-handed one and they all got covered in bones and gore. Cheese looked for shinies in the bone remains, but got distracted from his task.
 

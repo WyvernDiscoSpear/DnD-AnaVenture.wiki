@@ -1,0 +1,1 @@
+**Velka Bogwhisper** is a hag that lives in the bog. Her house is a tree stump that is larger in the inside than it looks on the outside.

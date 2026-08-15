@@ -12,3 +12,8 @@
 	- [[Hexgut]]
 	- [[Splort]]
 	- [[Grishnak]]
+	- Chief Splug
+	- [[Vexeroth]]
+	- Klink & Klank (Scouts)
+	- Scoutmaster Slipfang
+	- Clan Elder Narzug

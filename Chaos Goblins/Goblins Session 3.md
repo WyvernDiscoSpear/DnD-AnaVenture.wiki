@@ -1,12 +1,12 @@
 June 12, 2026
 
-- Lucas (Fizzhook)
-- Bob (HakenGobble)
-- Tom (Cheese)
-- Chad (Brock Lee)
-- Josue (Kha Ching)
+- Lucas ([[Fizzhook]])
+- Bob ([[HakenGobble]])
+- Tom ([[Cheese]])
+- Chad ([[Brock Lee]])
+- Josue ([[Kha Ching]])
 
-Let's raid Thornwick! The Chaos Goblins entered the city through the sewers and made their way underground. They popped out above ground in the city temple, where they began their search for "shinies", noting how polished the marble flooring was. More on that later.
+Let's raid [[Thornwick]]! The Chaos Goblins entered the city through the sewers and made their way underground. They popped out above ground in the city temple, where they began their search for "shinies", noting how polished the marble flooring was. More on that later.
 
 Cheese and Brock Lee set up as lookouts for the city's Spirit Guardians, while the Kha Ching, Fizzhook and HakenGobble busted open the lock on the coffer, and managed to make off with a lot of gems. HakenGobble also looted a shiny doorknob by pulling down on it, and ripping it out of the door.
 

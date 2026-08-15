@@ -1,1 +1,1 @@
-**Hexgut** is the [[Rotfinger Clan]] Artificer.
+**Hexgut** is the [[Rotfinger Clan]] Artificer. [[Velka Bogwhisper]] is his girlfriend (maybe).

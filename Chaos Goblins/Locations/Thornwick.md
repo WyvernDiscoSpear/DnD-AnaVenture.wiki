@@ -1,0 +1,1 @@
+**Thornwick** is a city defended by Spirit Guardians Dogs. The city temple has some special water that, when you are wet with it, the Spirit Guardians cannot see you.

@@ -4,7 +4,8 @@ GM: Lucas
 
 [Campaign on DND Beyond](https://www.dndbeyond.com/campaigns/join/79899561950799963)
 
-[[Ikean Session Negative One and 0]]
+- [[Ikean Session Negative One and 0]]
+- [[Ikean Session Prep]]
 
 ## Players
 

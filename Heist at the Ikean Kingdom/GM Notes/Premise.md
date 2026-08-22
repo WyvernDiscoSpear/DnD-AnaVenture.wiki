@@ -1,0 +1,5 @@
+- Heist at an ikea, as modern dungeon
+- use Wrath of Ashardalon tiles for tactical placement?
+- draw dungeon map on paper and bring out each piece as players move around
+- Enemies are named after ikea pieces (Hauga, kallex, saltsjobaden, lack, samba)
+- Players steal an artifact: either the ikea pencil, twine, or paper ruler. This is one of the 'free items'. that they dont have anymore

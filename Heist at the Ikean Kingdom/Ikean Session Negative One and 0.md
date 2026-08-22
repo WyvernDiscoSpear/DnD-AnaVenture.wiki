@@ -20,7 +20,7 @@ Re-flavoring is the name of the game! Want to make something that's borderline t
 
 You can create a "traditional" D&D character, or you can re-flavor your characters with modern day as much as you like! Here's some examples:
 
-- Paladin: Steele Macgunnson
+- Paladin: [[Steele Macgunnson]]
   - United States Marine. Uncle Sam and Lady Liberty are their patron gods. Weapons: ~~Longbow~~ Sniper Rifle, ~~Great Sword~~ Combat Knife. Casting "Divine Favor"? Corporal Macgunnson radios in for supplies, a pair of F-16s race across the sky, and a Black Hawk air drops a case of Incendiary bullets. Oh and a bald eagle screeches. America.
 - Barbarian: Midwestern Soccer Mom
   - Equipped with a grandma's well seasoned frying pan (club) and the keys to the minivan (dagger). May enter a "Rage" and demand to see the manager.

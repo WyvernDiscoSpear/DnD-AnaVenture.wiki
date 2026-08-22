@@ -18,6 +18,7 @@ In order to keep the repo compatible with both GitHub and Obsidian, we will use 
 	- GM Notes/
 		- CampaignID Session Prep.md
 		- CampaignID Session 1 Prep.md
+	- Locations
 	- NPCs and Factions/
 	- Player Characters/
 	- CampaignID Session 1.md

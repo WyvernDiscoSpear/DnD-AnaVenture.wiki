@@ -25,7 +25,7 @@ You can create a "traditional" D&D character, or you can re-flavor your characte
 - Barbarian: Midwestern Soccer Mom
   - Equipped with a grandma's well seasoned frying pan (club) and the keys to the minivan (dagger). May enter a "Rage" and demand to see the manager.
 - Warlock: An Instagram influencer whose followers are her patron
-	- (Onyx Lumiere from _Not Another DND Podcast)
+	- (Onyx Lumiere from _Not Another DND Podcast_)
 - Wizard: A "l33t_H4CK3r" in a black hoodie
   - Can hack everything and anything around them. Casting "Ray of Frost"? The A/C turns on high. "Unseen Servant"? They drop a small drone and fly it around. 
 - Rogue: A Cartoon Burglar

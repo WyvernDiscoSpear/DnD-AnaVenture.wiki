@@ -1,5 +1,5 @@
-
-2026-07-24
+> **GM's Note:** For anyone who's reading this as a sample for a one-shot, this is probably too much prep and text written out for a session that you're going to run once. I spent a lot of time writing, way more that I should have.
+> - Lucas
 
 ![[andreas-rocha-oldbookshop02.jpg]]
 
@@ -16,7 +16,7 @@
 - Explain characters already know each other and will jump in-media-res.
 - Players:
 	- Describe Character
-	- Choose if you're "Packing Light" or "Packing Heavy"
+	- ~~Choose if you're "Packing Light" or "Packing Heavy"~~
 - Players explain and describe their characters before the intro, as we jump in-media-res
 
 # Intro
@@ -44,6 +44,11 @@
     - A holy paint brush used by notable cleric, Bob Ross
     - An arcane wrist watch owned by Druid, Steve Irwin.
     - A note book containing notes on the light bulb and "Dancing Lights" spell, owned by artificer Thomas Edison.
+
+
+> [!NOTE] Session 2
+> Melee characters roll a strength check. Highest person is the one who smashes the display case
+
 
 # Escape [[The Museum of Arcane Artifacts and Industry]]
 
@@ -155,11 +160,20 @@ creatures:
 
 When all players reach the car, they meet "[[Agent Twelve]]", wearing a mechanics jumpsuit. He looks/sounds like Agent 47 from the _Hitman_ video game.
 
+
 ```encounter
 name: Getaway Driver
 creatures:
   - [[Noble, Agent Twelve], ally, 27,16]
 ```
+
+
+> [!NOTE] Session 2
+> Agent Twelve is replaced with [[Steele Macgunnson]]
+> When the first player runs into Steele, the party from session 1 makes a DC10 Arcana check with advantage.
+> Fail: Sense of Deja Vu
+> Pass: Sense of Deja Vu, but something feels different this time.
+
 
 The car is unable to start if players encountered a problem as a lair action:
 
@@ -182,13 +196,17 @@ Someone can repair the car: DC 15 INT or WIS. Add Land Vehicle proficiency. Othe
 
 
 - Meeting place: Furniture store workshop
-- Back room office
-	- large walnut desk with a black armchair
-	- She sits in the chair
+- ~~Back room office~~
+	- ~~large walnut desk with a black armchair~~
+	- ~~She sits in the chair~~
+- Pass 2 offices
+- conference room with a projector.
+- Hands each person a file folder
+- turns off the lights and turns on the projector
 - Ashley's boss hired you, got her message
 - HISTORY:
 	- ![[Ikean Empire]]
-- Her boss is the "True Heir", and he's looking to take back his empire.
+- SECRET: Her boss is the "True Heir", and he's looking to take back his empire.
 - 
 - Powerful artifacts to aid him in his quest.
 - Looking to collect the "[[Ikean Free Three]]": 
@@ -214,9 +232,6 @@ Someone can repair the car: DC 15 INT or WIS. Add Land Vehicle proficiency. Othe
 
 
 
-
-
-
 # The Ikea Warehouse
 
 **Music:** Hitman: 2 Showstopper
@@ -225,7 +240,9 @@ Someone can repair the car: DC 15 INT or WIS. Add Land Vehicle proficiency. Othe
 ## Getting into the building
 
 
-- Start a 6 piece clock: "The alarm goes off"
+- Start a 8 piece clock: "Guards find you"
+	- Every round the clock ticks
+- Flashback to planning how to get in
 - Getting into the building
 	- Trash crew comes around to take out the trash, has a door code
 	- hack the numpad
@@ -240,8 +257,8 @@ Visiting the Bistro gives you some jars of Lingonberry jam (1d10+2 =  `dice:1d10
 
 ### Entering the room
 > [!NOTE] Perception Check when you enter the room
-> DC 17 to really notice the nice flowers.
-> Players will not notice the mimic.
+> Session 1 DC 17 to really notice the nice flowers. Players will not notice the mimic.
+> Session 2: DC 17 to notice the really nice rug.
 
 - Room: 
 	- Large desk with a locked computer
@@ -250,10 +267,12 @@ Visiting the Bistro gives you some jars of Lingonberry jam (1d10+2 =  `dice:1d10
 	- Sofa on the side with an end table
 		- vase of flowers (Mimic)
 		- coaster
-	- Coffee table with someone's Starbucks coffee cup from yesterday
+	- Coffee table with someone's *Starbucks*>*ikea* coffee cup from yesterday
+	- 
 
 - Desk
-	- There's a note that the warehouse manager requesting to get the Operational Plan for next year
+	- SESSION 1 only 
+		- There's a note that the warehouse manager requesting to get the Operational Plan for next year
 	- Internal office memo: Stop writing your passwords on sticky notes. Use something easy to remember, like family, favorite sports team or interests
 		- this is circled with a pen
 
@@ -265,10 +284,35 @@ Visiting the Bistro gives you some jars of Lingonberry jam (1d10+2 =  `dice:1d10
 
 Play hangman to solve.
 
-Optional roleplay, pick a skill. DC15. Clock advances only if you fail your DC and pick an incorrect letter.
+Optional roleplay, pick a skill. DC13. Clock advances only if you fail your DC and pick an incorrect letter.
 
-- `ECONOMICAL ARMCHAIR`
-- `ASSEMBLY REQUIRED` - if they split the party, this word is used for the warehouse
+> [!NOTE] Session 1
+> - `ECONOMICAL ARMCHAIR`
+> - `ASSEMBLY REQUIRED` - if they split the party, this word is used for the warehouse
+
+
+> [!NOTE] Session 2
+> `ALLEN WRENCH INCLUDED` 5,6,8
+> `SWEDISH NAMING CONVENTION` 7,6,10
+
+- the vault is empty
+- you reach in and pull out the... calling card of another gang
+- cut to Fin, Cookie monster
+	- wheels in their mind are turning, recall the plan
+	- flashback montage
+		- original crew planning
+			- Fin
+			- Bob Top gun
+			- Steele
+		- detail
+			- 3 car malfunctions
+			- Fin/Bob - good cop bad cop routine - get info from the CEO's bookie
+			- Bob/Steele fake marital spat for Fin to get a copy of the janitor's master key
+		- circumstances already changed
+			- Bob had to leave but early enough to recommend Cookie Monster, whom you shared the full detailed plan
+			- Agent 12 got spooked, Steele took over as the driver and you had to quickly bring on a couple of other friends at the very last minute
+		- plan had worked so far
+		- but this? the twine already stolen? was not part of the plan.
 
 ### Leaving the room
 
@@ -280,7 +324,7 @@ Optional roleplay, pick a skill. DC15. Clock advances only if you fail your DC a
 - Otherwise 1 round between the mimic and the player, before the rest of the party goes
 
 ```encounter
-name: CEO's Office
+name: CEO's Office, Session 1
 creatures:
   - [[Mimic, Flower Vase Mimic], 19]
   - [[Steele Macgunnson],ally]
@@ -290,7 +334,7 @@ creatures:
 
 ## Alarm is raised
 
-When the alarm is raised, 1d2 = `dice:1d2` guards go to investigate.
+When the alarm is raised, 1d2+1 = `dice:1d2` guards go to investigate.
 
 ```encounter
 name: Alarm Guards
@@ -298,7 +342,9 @@ creatures:
   - Guard
 ```
 
-A new 4-piece clock is created: "Additional Backup Arrives", spawning 1d2=`dice:1d2` guards each time the clock is filled.
+Guards mention "more thieves", hinting at the [[Lilyhop Gang]]
+
+~~A new 4-piece clock is created: "Additional Backup Arrives", spawning 1d2=`dice:1d2` guards each time the clock is filled.~~
 
 ## The Warehouse Manager's Office
 
@@ -328,10 +374,11 @@ A new 4-piece clock is created: "Additional Backup Arrives", spawning 1d2=`dice:
 ```encounter
 name: Warehouse Mangager's Office
 creatures:
-  - [[Gelatinous Cube, Kallax - Gelatinous Storage Cube], 17]
-  - 
-  - 
+  - [[Gelatinous Cube, Kallax - Gelatinous Storage Cube],42]
+  - [[Rug of Smothering, Swedish Rug of Smothering],15]
 ```
+
+- **A player must Beat a DC 11 Str or Dex saving throw, or be grappled**. See [[Grappled (Condition)]]
 
 The cube loses interest after 2 rounds (presumably to go tell the guards)
 
@@ -344,57 +391,22 @@ creatures:
 ```
 
 ## Escape the store
-
-![[ikea-checkout-lanes.jpg]]
-
-If the alarm has been raised and players have already fought some guards, 1d2 = `dice:1d2` guards are posted at the checkout. Otherwise 1d4+2 = `dice:1d4+2` guards are there.
-
-```encounter
-name: Alarm Guards
-creatures:
-  - Guard
-```
-
-- "We have the doors locked and you are surrounded"
-
-- On the 2nd round of initiative
-	- hear a scream from the warehouse side
-	- a couch escapes and attacks everyone.
-	- Warehouse workers yell that it's "not-production ready" 
-	- The couch eats one of the guards holding the key
-	- players need to kill the couch and get the key in order to escape. Guards can be ignored
-
-
-```encounter
-name: Final Checkout
-creatures:
-  - [Elephant, Jättebo (Couch)]
-```
-
-If players need help, Warehouse employees come to help.
-
-```encounter
-creatures:
-  - [[Knight, Warehouse Worker], friendly]
-```
-
-![[jaettebo-self.jpg]]
-![[jaettebo-room.jpg]]
-![[jaettebo-open.jpg]]
-- If questioned why the warehouse guys are letting you go:
-	- intimidation check
-	- deception check
-	- warehouse guys make an intelligence check: they think you're just taking some of the free twine. Get out of here and come back at store hours, creeps.
-	- else: The warehouse guys don't get paid enough to care that you're stealing
-
-**Music** as you pile into the van: Hitman Mission Accomplished
+![[Escape the Store Prep - Session 1]]
+![[Escape the Store Prep - Session 2]]
 
 # Back at the Workshop
 
 ![[bob-collage.png]]
 
 - return to the office
-- the room looks as before, but except the armchair is facing away from away from you.
+- the conference room looks as before, but except the armchair is facing away from away from you.
+- Ashley is there, she asks to take the artifacts.
+- she hands the pencil blade of luck to the person in the chair
+- "we finally have all 3 in our possession"
+- spins around to reveal [[Puppet Bob]]
+- he says to Ashley: "Sister, the time has come for us to retake it is time we"
+
+
 - male voice
 	- "Have you brought me my artifacts?"
 	- "good, very good"

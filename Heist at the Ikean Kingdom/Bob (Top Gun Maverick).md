@@ -1,1 +1,0 @@
-Literally Bob from Top Gun Maverick. Doesn't know how he got to the in-game world, and is very confused.

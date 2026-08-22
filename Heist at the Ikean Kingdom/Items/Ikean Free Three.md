@@ -2,3 +2,7 @@
 - [[Ikean Ruler of Measured Focus]]
 - [[Ikean Pencil Blade of Luck]]
 - [[Ikean Twine of Entanglement]]
+![[ikea-ruler-pencil-stand.jpg]]
+![[ikea-ruler-1.jpg]]
+![[ikea-pencil.jpg]]
+![[ikea-twine.jpg]]

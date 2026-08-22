@@ -11,6 +11,11 @@ GM: Lucas
 
 - Britny: [[Fin Diesel]], Monk
 - Bob: [[Bob (Top Gun Maverick)]], Rogue
+- Bob: [[Cookie Monster]], Barbarian
+- Josue: [[Wagie]], Warlock
+- Paul: [[Miss Demeanor]], Cleric
+- Tom: [[Druthak Twoknife]], Paladin
 
 ## Session Notes
 - [[Ikean Session 1]]
+- [[Ikean Session 2]]

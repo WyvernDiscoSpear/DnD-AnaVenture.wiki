@@ -1,6 +1,4 @@
-Date: August 7, 2025
-
-GM: Lucas
+Date: August 7, 2026
 
 Party:
 
@@ -9,7 +7,7 @@ Party:
 - [[Steele Macgunnson]]
 
 - Had 3 car misfunctions
-	- oil pressure problem
+	- Oil Pressure Problem
 	- Dead Battery
 	- Low Alternator Charge
 - Getting into the Ikea

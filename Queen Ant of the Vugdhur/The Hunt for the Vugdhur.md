@@ -8,7 +8,7 @@ Players:
 - Bob (Stabby, Rogue)
 - Chad (Anora, Druid)
 - Daniel (Vorgulk)
-- Tom (Druthak Two-Knife, Paladin)
+- Tom ([[Druthak Twoknife]], Paladin)
 
 Our players find themselves in a desert town tavern, where they get into an arm wrestling match against another party, winning 2 of 3 matches.
 

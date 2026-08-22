@@ -24,7 +24,8 @@ reactions:
       attack_bonus: 0
 ```
 
-- Human
+**Steele Macgunnson** is a Human Paladin.
+
 - Wears camo-green fatigues
 - Looks a little young to be running with a crew of criminals
 - Has blonde hair pulled into a bun and freckles

@@ -1,5 +1,7 @@
 # Heist at the Ikean Kingdom
 
+![[ikea-at-night.jpg]]
+
 GM: Lucas
 
 [Campaign on DND Beyond](https://www.dndbeyond.com/campaigns/join/79899561950799963)

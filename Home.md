@@ -13,11 +13,12 @@ This wiki is intended to be used with [Obsidian](https://obsidian.md/), and not 
 2. [[The Battle Royale]]
 3. [[OneShot Session 3]]
 4. [[The Hunt for the Vugdhur]]
-5. [[Ikean Homepage]]
 
 # Campaigns
 
-1. Chaos Goblins!! 
+2. Chaos Goblins!! 
 	1. [[Goblins Homepage]]
-2. Sandlow Campaign
+3. Sandlow Campaign
 	1. [[Sandlow Homepage]]
+4. Ikean Two-Shot
+	1. [[Ikean Homepage]]

@@ -117,7 +117,7 @@
   * [[The Hunt for the Vugdhur]]
 </details>
 
-<details><summary> Sandlow Campaign </summary>
+<details open><summary> Sandlow Campaign </summary>
 
   * 【Locations】
     * [[Sandlow]]

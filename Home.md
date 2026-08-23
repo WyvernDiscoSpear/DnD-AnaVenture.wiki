@@ -16,9 +16,9 @@ This wiki is intended to be used with [Obsidian](https://obsidian.md/), and not 
 
 # Campaigns
 
-2. Chaos Goblins!! 
+1. Chaos Goblins!! 
 	1. [[Goblins Homepage]]
+2. Ikean Two-Shot
+	1. [[Ikean Homepage]]
 3. Sandlow Campaign
 	1. [[Sandlow Homepage]]
-4. Ikean Two-Shot
-	1. [[Ikean Homepage]]

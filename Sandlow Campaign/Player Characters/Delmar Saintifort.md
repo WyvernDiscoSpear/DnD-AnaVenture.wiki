@@ -1,0 +1,1 @@
+**Delmar Saintifort** is [[Arielle Saintifort]]'s older brother and is a Historian and Playwright. He is close friends with [[Alacar Elcanswor]], whom he met at the University.

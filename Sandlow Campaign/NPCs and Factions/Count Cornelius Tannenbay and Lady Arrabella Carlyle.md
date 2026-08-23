@@ -1,0 +1,1 @@
+**Count Cornelius Tannenbay and Lady Arrabella Carlyle** are historical figures in the realm's history, from a couple of centuries ago. They each kept a journal, but the whereabouts of those two books are unknown.

@@ -23,7 +23,7 @@ creatures:
 ```
 
 
-![[DnD-AnaVenture.wiki/Bestiary/Bard Adventurer|Bard Adventurer]]
+![[Bard Adventurer|Bard Adventurer]]
 - hold person - "NOT" movin' right along
 - bravery - 
 - blindness - rainbow connection 

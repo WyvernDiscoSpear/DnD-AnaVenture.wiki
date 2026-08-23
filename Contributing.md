@@ -29,3 +29,7 @@ In order to keep the repo compatible with both GitHub and Obsidian, we will use 
 - E.g.
 	- Campaign Name: `Chaos Goblins!!`
 	- Campaign ID: `Goblins`
+
+# The Sidebar
+
+The [[_Sidebar]] is used on GitHub's web viewer and is generated based on this [Python Script (for GitLab)](https://github.com/KanoeGitHub/create-sidebar-for-gitlabwiki). It has been tweaked for use with GitHub, but those changes have not yet been published.

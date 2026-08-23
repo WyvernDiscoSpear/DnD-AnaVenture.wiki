@@ -127,11 +127,11 @@
     * [[Circle of Grain Merchants]]
     * [[Cordelia Saintifort]]
     * [[Count Cornelius Tannenbay and Lady Arrabella Carlyle]]
+    * [[Delmar Saintifort]]
     * [[Rizah]]
   * 【Player Characters】
     * [[Alacar Elcanswor]]
     * [[Arielle Saintifort]]
-    * [[Delmar Saintifort]]
     * [[Guiro]]
   * [[Sandlow Homepage]]
   * [[The Scent of Jasmine in Sandlow]]

@@ -21,36 +21,36 @@ Proficiencies and Expertise are indicated with a `(P)` and `(E)`, respectively.
 - **Strength**
 	- **Athletics**
 - **Dexterity**
-	- **Acrobatics** (P)
+	- **Acrobatics** `(P)`
 		- Origin: Entertainer
-	- **Sleight of Hand** (P)
+	- **Sleight of Hand** `(P)`
 		- 1st Level Bard
 	- **Stealth**
 - **Constitution**
 - **Intelligence**
-	- **Arcana** (P)
+	- **Arcana** `(P)`
 		- 3rd Level Bard (College of Lore)
-	- **History** (P)
+	- **History** `(P)`
 		- 3rd Level Bard  (College of Lore)
 	- **Investigation**
 	- **Nature**
 	- **Religion**
 - **Wisdom**
 	- **Animal Handling**
-	- **Insight** (P)
+	- **Insight** `(P)`
 		- 1st Level Bard
-	- **Medicine** (P)
+	- **Medicine** `(P)`
 		- "Skillful" (Human trait)
 	- **Perception**
 	- **Survival**
 - **Charisma**
-	- **Deception** (P)
+	- **Deception** `(P)`
 		- 3rd Level Bard  (College of Lore)
 	- **Intimidation**
-	- **Performance** (P, E)
+	- **Performance** `(P, E)`
 		- Origin: Entertainer
 		- 2nd Level Bard
-	- **Persuasion** (P, E)
+	- **Persuasion** `(P, E)`
 		- 1st Level Bard
 		- 2nd Level Bard
 

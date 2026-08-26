@@ -21,7 +21,7 @@ Session Outline:
 6. basement investigation
 7. meet Rizah
 
-Last Session, our heroes wandered into a desert town known as [[Sandlow]], and quickly found themselves being hired by a grain merchant to investigate a theft by a Robin-Hood character by the name of "[[Rizah]]".
+Last Session, our heroes wandered into a desert town known as [[Sanlow]], and quickly found themselves being hired by a grain merchant to investigate a theft by a Robin-Hood character by the name of "[[Rizah]]".
 
 Investigating the room, Darius smelled the scent of Jasmine, Alacar went through the books and discovered the grain merchants were charging a five-times mark-up, and T'Leth spoke with a neighboring shop owner, who pointed the party towards a place known as the "[[Coffee House of Secrets]]". That is, not before HaknSlash and Darius got into a fight with some thugs outside, with Rawg smashed a hole in the grain merchant's store, Wile E. Coyote-style, to join the fray.
 

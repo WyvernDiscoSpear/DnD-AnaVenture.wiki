@@ -228,6 +228,6 @@ Adding a Hammered Dulcimer to her gear would allow her to add additional variety
 
 Arielle and her siblings are working on writing a musical theater show about [[Count Cornelius Tannenbay and Lady Arrabella Carlyle]]. They've already done research at the Torrencia Public Library and Archives, but they're looking to get their hands on Tannenbay and Carlyle's journals, as primary sources.
 
-Jumping at the chance to explore, Arielle took it upon herself to head out and search for the journals. [[Alacar Elcanswor]] suggested she start her search in [[Sandlow]].
+Jumping at the chance to explore, Arielle took it upon herself to head out and search for the journals. [[Alacar Elcanswor]] suggested she start her search in [[Sanlow]].
 
 > **Player's Note:** Depending on how the first session goes and if members of the One Shot party are returning, Alacar may have been the one to introduce Arielle to the others.

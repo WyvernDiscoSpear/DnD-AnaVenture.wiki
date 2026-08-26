@@ -120,7 +120,7 @@
 <details open><summary> Sandlow Campaign </summary>
 
   * 【Locations】
-    * [[Sandlow]]
+    * [[Sanlow]]
     * [[Torrencia]]
   * 【NPCs and Factions】
     * [[Agustin Saintifort]]
@@ -133,7 +133,7 @@
     * [[Alacar Elcanswor]]
     * [[Arielle Saintifort]]
     * [[Guiro]]
-  * [[Sandlow Homepage]]
-  * [[The Scent of Jasmine in Sandlow]]
+  * [[Sanlow Homepage]]
+  * [[The Scent of Jasmine in Sanlow]]
 </details>
 

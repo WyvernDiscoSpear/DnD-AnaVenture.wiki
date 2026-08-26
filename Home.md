@@ -9,7 +9,7 @@ This wiki is intended to be used with [Obsidian](https://obsidian.md/), and not 
 
 # One-Shots
 
-1. [[The Scent of Jasmine in Sandlow]]
+1. [[The Scent of Jasmine in Sanlow]]
 2. [[The Battle Royale]]
 3. [[OneShot Session 3]]
 4. [[The Hunt for the Vugdhur]]
@@ -20,5 +20,5 @@ This wiki is intended to be used with [Obsidian](https://obsidian.md/), and not 
 	1. [[Goblins Homepage]]
 2. Ikean Two-Shot
 	1. [[Ikean Homepage]]
-3. Sandlow Campaign
-	1. [[Sandlow Homepage]]
+3. Sanlow Campaign
+	1. [[Sanlow Homepage]]

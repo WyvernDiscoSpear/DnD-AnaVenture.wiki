@@ -1,1 +1,1 @@
-**Rizah** is a "Robin Hood"-style thief in the city of [[Sandlow]]. She steals from the [[Circle of Grain Merchants]].
+**Rizah** is a "Robin Hood"-style thief in the city of [[Sanlow]]. She steals from the [[Circle of Grain Merchants]].

@@ -117,19 +117,17 @@ Proficiencies and Expertise are indicated with a `(P)` and `(E)`, respectively.
 
 - Strength: **12**
 	- Rolled 12
-- Dexterity: **13**
-	- Rolled 12
-	- Entertainer Background: +1
-- Constitution: **17**
+- Dexterity: **17**
 	- Rolled 16
-	- Human ASI: +1
+	- Entertainer Background: +1
+- Constitution: **12**
+	- Rolled 12
 - Intelligence: **12**
 	- Rolled 12
 - Wisdom: **13**
 	- Rolled 13
-- Charisma: **20**
+- Charisma: **18**
 	- Rolled 16
-	- Human ASI: +2
 	- Entertainer Background: +2
 
 # Equipment

@@ -113,6 +113,12 @@ Proficiencies and Expertise are indicated with a `(P)` and `(E)`, respectively.
 
 > _[[Cordelia Saintifort]] always kept a first aid kit close by at the library. Cordelia was quite skilled in medicine, and Arielle learned a lot from her._
 
+**Languages:**
+- Common
+- Common Sign Language
+	- _Arielle and her siblings found it quite handy to know Common Sign Language, as they used it to signal and communicate with each other backstage during performances._
+- Elvish
+
 # Ability Scores
 
 - Strength: **12**
@@ -204,7 +210,7 @@ Proficiencies and Expertise are indicated with a `(P)` and `(E)`, respectively.
 
 **Alignment:** Arielle is generally Lawful Good, but occasionally may act under a Neutral Good alignment.
 
-**Character Flaw:** Arielle feels overshadowed by her older siblings, who are all respected and well established in their respective fields, something she's jealous of. Everyone in her family also has a physical representation of their arts (a produced history book, painting or theater stage). Arielle has sheet music of songs that she's written, but as most people cannot read music, they're usually unimpressed unless she actively performs it for them.
+**Character Flaw:** While she loves her siblings dearly, Arielle, at times, feels overshadowed by her older siblings, who are all respected and well established in their respective fields, something she's jealous of. Everyone in her family also has a physical representation of their arts (a produced history book, painting or theater stage). Arielle has sheet music of songs that she's written, but as most people cannot read music, they're usually unimpressed unless she actively performs it for them.
 
 She also often tries to "prove herself", so sometimes she acts overconfidently and a bit recklessly. She is generally quite talented (Bard: [[Jack of All Trades]]) so at times she's able to succeed at whatever she's attempting, but when she does get into trouble, she generally is able to talk her way out of it (being mechanically an Expert in Persuasion).
 

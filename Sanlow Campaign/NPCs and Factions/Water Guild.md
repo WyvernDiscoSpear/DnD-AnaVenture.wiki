@@ -1,0 +1,1 @@
+The **Water Guild** is a guild operating out of [[Sanlow]].

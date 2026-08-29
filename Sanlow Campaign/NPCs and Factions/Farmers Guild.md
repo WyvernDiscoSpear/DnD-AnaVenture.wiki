@@ -1,0 +1,1 @@
+The **Farmers Guild** is a guild operating out of [[Sanlow]].

@@ -112,16 +112,6 @@ Start Encounter.
 
 When a guard grapples a player, they can use an Action to magically handcuff and Restrain the player. Players can escape restraints by a DC10+monsterSTR, or a friend can remove the restraints, or carry another player.
 
-
-![[Grappled (Condition)]]
-
-
-![[Restrained (Condition)]]
-
-
-![[Fall Damage]]
-
-
 - Museum:
 	- 2 floors, currently on second story
 	- Describe rooms later
@@ -378,7 +368,7 @@ creatures:
   - [[Rug of Smothering, Swedish Rug of Smothering],15]
 ```
 
-- **A player must Beat a DC 11 Str or Dex saving throw, or be grappled**. See [[Grappled (Condition)]]
+- **A player must Beat a DC 11 Str or Dex saving throw, or be grappled**. See [[Grappled]]
 
 The cube loses interest after 2 rounds (presumably to go tell the guards)
 

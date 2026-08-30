@@ -12,7 +12,7 @@ Players:
 - Ben (Cleira - Bard)
 - Bob (Stabby - Halfing Rogue)
 
-[Join the campaign on D&D Beyond!](www.dndbeyond.comcampaigns/join/76018723849330581)
+[Join the campaign on D&D Beyond!](www.dndbeyond.comcampaigns/join/76018723849330581/)
 
 Our players find themselves in a battle royale!
 

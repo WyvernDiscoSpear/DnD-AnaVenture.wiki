@@ -37,28 +37,8 @@
     * [[Jack of All Trades]]
     * [[Second Wind]]
     * [[Spellcasting (Bard)]]
-  * 【Condition】
-    * [[Grappled (Condition)]]
-    * [[Restrained (Condition)]]
-  * 【Equipment】
-    * [[Healer's Kit]]
-    * [[Musical Instrument]]
-  * [[Fall Damage]]
-  * 【Feats】
-    * [[Healer]]
   * [[Heroic Inspriration]]
-  * [[Long Rest]]
-  * 【Origin】
-    * [[Entertainer]]
-    * [[Musician]]
-  * [[Ritual]]
-  * [[Short Rest]]
-  * 【Species】
-    * [[Human]]
-  * 【Spells】
-    * [[Charm Person]]
-    * [[Silvery Barbs]]
-    * [[Unseen Servant]]
+  * [[Regaining Spell Slots On A Short Rest]]
 </details>
 
 <details><summary> Heist at the Ikean Kingdom </summary>
@@ -117,9 +97,10 @@
   * [[The Hunt for the Vugdhur]]
 </details>
 
-<details open><summary> Sandlow Campaign </summary>
+<details open><summary> Sanlow Campaign </summary>
 
   * 【Locations】
+    * [[Bugun]]
     * [[Sanlow]]
     * [[Torrencia]]
   * 【NPCs and Factions】
@@ -128,7 +109,9 @@
     * [[Cordelia Saintifort]]
     * [[Count Cornelius Tannenbay and Lady Arrabella Carlyle]]
     * [[Delmar Saintifort]]
+    * [[Farmers Guild]]
     * [[Rizah]]
+    * [[Water Guild]]
   * 【Player Characters】
     * [[Alacar Elcanswor]]
     * [[Arielle Saintifort]]

@@ -5,3 +5,4 @@
 - Visit the [[Elf Enclave]]
 	- where do the elves get water from?
 - Investigate where the [[Preying Mantis Gourd of Water]] come from?
+- Follow up on what happened to [[Rizah]]

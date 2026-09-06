@@ -1,0 +1,1 @@
+**The Assayer** is a person from the [[Obsidian Complex]] who gives out missions

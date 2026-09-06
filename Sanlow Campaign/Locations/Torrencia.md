@@ -1,4 +1,4 @@
-**Torrencia** is a major city located on [[Bugun]], near [[Sanlow]].
+**Torrencia** is a major city.
 
 The city has a Public Library and Archives, as well as a Theater.
 

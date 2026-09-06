@@ -99,25 +99,45 @@
 
 <details open><summary> Sanlow Campaign </summary>
 
+  * 【Artifacts and Items】
+    * [[Preying Mantis Gourd of Water]]
+    * [[Stormmark]]
+    * [[The Sanlow Curse]]
   * 【Locations】
     * [[Bugun]]
+    * [[Deep Cut]]
     * [[Sanlow]]
+    * [[The Fist]]
     * [[Torrencia]]
   * 【NPCs and Factions】
     * [[Agustin Saintifort]]
     * [[Circle of Grain Merchants]]
     * [[Cordelia Saintifort]]
     * [[Count Cornelius Tannenbay and Lady Arrabella Carlyle]]
+    * [[Dass]]
     * [[Delmar Saintifort]]
+    * [[Elf Enclave]]
     * [[Farmers Guild]]
+    * [[Guild Colors]]
+    * [[Obsidian Complex]]
+    * [[Our Ship]]
+    * [[Preying Mantis-like Bugs]]
+    * [[Prime Minister of Sanlow]]
     * [[Rizah]]
+    * [[The Assayer]]
+    * [[The Concierge]]
     * [[Water Guild]]
+  * [[Ongoing Plot Threads]]
   * 【Player Characters】
     * [[Alacar Elcanswor]]
     * [[Arielle Saintifort]]
     * [[Guiro]]
+    * [[HakenSlash]]
+    * [[Sombra]]
+    * [[Veyra]]
   * [[Sanlow Homepage]]
-  * [[The Scent of Jasmine in Sanlow]]
+  * [[Sanlow Prequel OneShot]]
+  * [[Sanlow Session 1]]
 </details>
 
 #sidebar

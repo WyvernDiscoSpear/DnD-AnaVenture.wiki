@@ -1,0 +1,1 @@
+**Preying Mantis Gourd of Water** is a container of water dropped by the [[Preying Mantis-like Bugs]]. The water tastes refreshing and good, unlike the water from the Water Guild.

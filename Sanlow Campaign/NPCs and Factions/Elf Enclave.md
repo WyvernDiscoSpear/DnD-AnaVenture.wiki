@@ -1,0 +1,1 @@
+**Elf Enclave** is a location in Sanlow. It is surrounded by Cacti walls.

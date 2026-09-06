@@ -21,6 +21,7 @@ In order to keep the repo compatible with both GitHub and Obsidian, we will use 
 	- Locations
 	- NPCs and Factions/
 	- Player Characters/
+	- Artifacts and Items
 	- CampaignID Session 1.md
 	- CampaignID Session 2.md
 	- CampaignID Homepage.md

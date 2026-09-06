@@ -9,7 +9,7 @@ This wiki is intended to be used with [Obsidian](https://obsidian.md/), and not 
 
 # One-Shots
 
-1. [[The Scent of Jasmine in Sanlow]]
+1. [[Sanlow Prequel OneShot]]
 2. [[The Battle Royale]]
 3. [[OneShot Session 3]]
 4. [[The Hunt for the Vugdhur]]

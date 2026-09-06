@@ -1,0 +1,7 @@
+- Rescue the King's Son
+	- Original quest before getting on the boat
+- Check in on our boat's repairs
+- End the [[The Sanlow Curse]]
+- Visit the [[Elf Enclave]]
+	- where do the elves get water from?
+- Investigate where the [[Preying Mantis Gourd of Water]] come from?

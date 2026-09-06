@@ -1,0 +1,1 @@
+**The Concierge** is a person at the [[Obsidian Complex]] Sanctuary who can give out missions or we can talk to him for "other things" (probably hiring other people - he won't give us the menu)

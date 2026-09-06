@@ -8,10 +8,13 @@ _Set in the desert city of Sanlow on the continent of [[Bugun]], this sandbox ca
 
 ## Players
 
+- Bob ([[HakenSlash]], Fighter)
+- Britny ([[Veyra]], Rogue)
 - Lucas ([[Arielle Saintifort]], Bard)
+- Josue ([[Sombra]], Sorcerer)
 
 
 ## Session Notes
 
-1. [[The Scent of Jasmine in Sanlow]] (Prequel One-Shot)
-2. 
+1. [[Sanlow Prequel OneShot]] (Prequel One-Shot)
+2. [[Sanlow Session 1]]

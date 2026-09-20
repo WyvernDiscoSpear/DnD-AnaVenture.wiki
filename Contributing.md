@@ -18,10 +18,12 @@ In order to keep the repo compatible with both GitHub and Obsidian, we will use 
 	- GM Notes/
 		- CampaignID Session Prep.md
 		- CampaignID Session 1 Prep.md
-	- Locations
+	- Historic Events/
+		- (This could be historic events in the realm's history, or major flashbacks or moments of a character's backstory.)
+	- Locations/
 	- NPCs and Factions/
 	- Player Characters/
-	- Artifacts and Items
+	- Artifacts and Items/
 	- CampaignID Session 1.md
 	- CampaignID Session 2.md
 	- CampaignID Homepage.md

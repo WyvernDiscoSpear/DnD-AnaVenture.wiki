@@ -2,11 +2,11 @@
 ![[arielle-saintifort.jpg]]
 
 - Player: Lucas
-- [Character Sheet on D&D Beyond](https://www.dndbeyond.com/characters/169268030) Note, her character sheet in incomplete.
+- [Character Sheet on D&D Beyond](https://www.dndbeyond.com/characters/169268030) 
 
 **Arielle "Ari" Saintifort** (pronounced "ARE-ee-el" "sah-IN-tee-fort") is a Human Bard (College of Lore) from the city of [[Torrencia]].
 
-Arielle is incredibly charismatic, kind, and supportive of her allies. She is also talkative, social, and persuasive, and sometimes can be a little mischievous with that. She loves the attention she gets when playing music or dancing while playing, and often performs with her [[Unseen Servant]]/Pseudo-Familiar, [[Guiro]].
+Arielle is incredibly charismatic, kind, and supportive of her allies. She is also talkative, social, and persuasive, and sometimes can be a little mischievous. She loves the attention she gets when playing music or dancing while playing, and often performs with her [[Unseen Servant]]/Pseudo-Familiar, [[Guiro]].
 
 **On the Battlefield:** Arielle's role is a heavy support class. She focuses on buffing allies through Bardic inspiration, Heroism, and Enlarge, reviving other players with Cure Wounds and Battle Medic ([[Healer]] feat). Her [[Musician]] feat allows her to give Heroic Inspiration to other players after a rest, and the [[Inspiring Leader]] feat at Level 4 will allow her to give Temp HP to allies as well.
 

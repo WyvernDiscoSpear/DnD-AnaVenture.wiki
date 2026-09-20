@@ -1,0 +1,1 @@
+**The Recruiter** is one of the three staff members of the [[Obsidian Compact]]. He wears a yellow [[Headscarf]].

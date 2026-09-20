@@ -1,0 +1,1 @@
+**The Furnace** is a quarter in Sanlow. They have fighting pits.

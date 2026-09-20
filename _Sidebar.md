@@ -100,17 +100,28 @@
 <details open><summary> Sanlow Campaign </summary>
 
   * 【Artifacts and Items】
+    * [[Amulets of the Water Guild]]
+    * [[False Protect Trinket]]
+    * [[Headscarf]]
     * [[Preying Mantis Gourd of Water]]
     * [[Stormmark]]
     * [[The Sanlow Curse]]
+  * 【Historic Events】
+    * [[Veyra's Vision]]
   * 【Locations】
     * [[Bugun]]
     * [[Deep Cut]]
+    * [[Heritage]]
+    * [[Providence]]
     * [[Sanlow]]
+    * [[Shawnee]]
     * [[The Fist]]
+    * [[The Furnace]]
     * [[Torrencia]]
+    * [[Westbury]]
   * 【NPCs and Factions】
     * [[Agustin Saintifort]]
+    * [[Baja Syndicate]]
     * [[Circle of Grain Merchants]]
     * [[Cordelia Saintifort]]
     * [[Count Cornelius Tannenbay and Lady Arrabella Carlyle]]
@@ -118,14 +129,17 @@
     * [[Delmar Saintifort]]
     * [[Elf Enclave]]
     * [[Farmers Guild]]
-    * [[Guild Colors]]
-    * [[Obsidian Complex]]
+    * [[Guild Headscarf Colors]]
+    * [[Magister Orith]]
+    * [[Obsidian Compact]]
     * [[Our Ship]]
     * [[Preying Mantis-like Bugs]]
     * [[Prime Minister of Sanlow]]
     * [[Rizah]]
+    * [[Telvin]]
     * [[The Assayer]]
     * [[The Concierge]]
+    * [[The Recruiter]]
     * [[Water Guild]]
   * [[Ongoing Plot Threads]]
   * 【Player Characters】
@@ -133,11 +147,13 @@
     * [[Arielle Saintifort]]
     * [[Guiro]]
     * [[HakenSlash]]
+    * [[Kaius]]
     * [[Sombra]]
     * [[Veyra]]
   * [[Sanlow Homepage]]
   * [[Sanlow Prequel OneShot]]
   * [[Sanlow Session 1]]
+  * [[Sanlow Session 2]]
 </details>
 
 #sidebar

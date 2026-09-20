@@ -1,0 +1,1 @@
+A Headscarf in Sanlow indicates a person's Guild (see [[Guild Headscarf Colors]]), as well as their wealth status, by the number of gold threads in the headscarf.

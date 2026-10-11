@@ -13,6 +13,7 @@ This wiki is intended to be used with [Obsidian](https://obsidian.md/), and not 
 2. [[The Battle Royale]]
 3. [[OneShot Session 3]]
 4. [[The Hunt for the Vugdhur]]
+5. [[Smuggling in the Shellstone Isles]]
 
 # Campaigns
 

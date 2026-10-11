@@ -156,4 +156,18 @@
   * [[Sanlow Session 2]]
 </details>
 
-#sidebar
+<details><summary> Shellstone Isles </summary>
+
+  * [[Boat Combat Rules]]
+  * 【Locations】
+    * [[Harlock]]
+  * 【NPCs and Factions】
+    * [[Captain Aphra Tadena]]
+    * [[Ember Quint]]
+    * [[Seas the Day]]
+    * [[The Storyteller]]
+  * 【Player Characters】
+  * [[Shellstone Isles Session Prep]]
+  * [[Smuggling in the Shellstone Isles]]
+</details>
+

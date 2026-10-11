@@ -1,0 +1,4 @@
+- An unknown woman in Sanlow telling stories of (fictitious?) far away lands.
+- She wears a white headscarf, with blue thread decorations depicting ocean waves. 
+- She's not from the Water Guild
+- Older woman, graying hair, wrinkled skin.

@@ -1,0 +1,6 @@
+- is a city outside of Sanlow
+	- about 1 day's ride away
+- Standard small town
+- has farms nearby
+	- Has a distinct smell of earth, mass of green - odd for the desert
+- 

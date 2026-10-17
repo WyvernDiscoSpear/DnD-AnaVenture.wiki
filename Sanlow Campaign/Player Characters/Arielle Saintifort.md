@@ -1,5 +1,5 @@
 
-![[arielle-saintifort.jpg]]
+![[Arielle-Saintifort-hero-forge.png]]
 
 - Player: Lucas
 - [Character Sheet on D&D Beyond](https://www.dndbeyond.com/characters/169268030) 

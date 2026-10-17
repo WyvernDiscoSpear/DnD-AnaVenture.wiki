@@ -1,0 +1,3 @@
+- A hammered dulcimer previously owned by the [[Elven Enclave]]
+- It has not been played for many years and is missing strings
+- Has been restrung by Arielle

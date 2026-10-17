@@ -12,4 +12,4 @@ Members of a guild wear a [[Headscarf]] of their guild's color.
 | red           | Merchants             | [[Astor]]               |
 | brown         | Crafters              | [[Astor]]               |
 |               | Grave Diggers         | [[The Fist]]            |
-| white         | No guild, mercenaries | Anywhere, mostly Ring 4 |
+| white/beige   | No guild, mercenaries | Anywhere, mostly Ring 4 |

@@ -22,6 +22,6 @@ Motto: "Justice Beyond All Things"
 Break these rules and you will be "scattered"
 
 # Seeks Justice by:
-1. Investigating
+1. Investigating issues
 2. Protecting (a person or item)
 3. Enforcement of justice

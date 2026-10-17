@@ -1,20 +1,26 @@
+# Immediate To-Dos
+
+- Divvy up the loot:
+	- 250 gold (for the party)
+	- [[Viscarus's Magical Garnet Ring]]
+	- [[Viscarus's Wand]]
+	- [[Viscarus's Scimitar]]
+	- Dragon tooth - crafted in to necklaces for the party
+	- dragon head - taken to mount on the wall of the Sanctuary
+	- dragon scales - to be used for upgrading Hakenslash's armor
+- Investigate the fires at the harbor
+
 # Short-Term Goals
 
-- Visit the [[Elf Enclave]]
-	- where do the elves get water from?
-- Investigate where the [[Preying Mantis Gourd of Water]] come from?
+- Investigate where the [[Preying Mantis Gourd of Water]] comes from
 - Follow up on what happened to [[Rizah]]
-- According to the Sanlow Laws:
-	- Is the "Create Food and Drink" spell allowed?
-	- Is creating soup allowed?
-	- Is a hot dog a sandwich?
-- Find the remaining 4 [[False Protect Trinket]]
 - Learn more about the history of Sanlow in [[Heritage]]
+- Return to the [[Elven Enclave]] to play them a song on [[Arielle's Hammered Dulcimer]]
 
 # Long-Term Goals
 
 - Rescue the King's Son
 	- Original quest before getting on the boat
-- Check in on our boat's repairs
+	- Check in on our boat's repairs
 - End the [[The Sanlow Curse]]
 - What is the history of Sanlow? Was there previously water? See [[Veyra's Vision]]

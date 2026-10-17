@@ -1,1 +1,2 @@
 - No one has used the port in years and we can't leave by boat
+- [[Essoret]] confirms that the curse has existed for over 180 years

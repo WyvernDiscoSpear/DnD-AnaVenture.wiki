@@ -79,6 +79,17 @@
 <details><summary> One-Shots </summary>
 
   * [[OneShot Session 3]]
+  * 【Shellstone Isles】
+    * [[Boat Combat Rules]]
+    * 【Locations】
+      * [[Harlock]]
+    * 【NPCs and Factions】
+      * [[Captain Aphra Tadena]]
+      * [[Ember Quint]]
+      * [[Seas the Day]]
+      * [[The Storyteller]]
+    * [[Shellstone Isles Session Prep]]
+    * [[Smuggling in the Shellstone Isles]]
   * [[The Battle Royale]]
 </details>
 
@@ -101,22 +112,28 @@
 
   * 【Artifacts and Items】
     * [[Amulets of the Water Guild]]
+    * [[Arielle's Hammered Dulcimer]]
     * [[False Protect Trinket]]
     * [[Headscarf]]
     * [[Preying Mantis Gourd of Water]]
     * [[Stormmark]]
     * [[The Sanlow Curse]]
+    * [[Viscarus's Magical Garnet Ring]]
+    * [[Viscarus's Scimitar]]
+    * [[Viscarus's Wand]]
   * 【Historic Events】
     * [[Veyra's Vision]]
   * 【Locations】
     * [[Bugun]]
     * [[Deep Cut]]
+    * [[Feat Row]]
     * [[Heritage]]
     * [[Providence]]
     * [[Sanlow]]
     * [[Shawnee]]
     * [[The Fist]]
     * [[The Furnace]]
+    * [[Tilford]]
     * [[Torrencia]]
     * [[Westbury]]
   * 【NPCs and Factions】
@@ -127,7 +144,8 @@
     * [[Count Cornelius Tannenbay and Lady Arrabella Carlyle]]
     * [[Dass]]
     * [[Delmar Saintifort]]
-    * [[Elf Enclave]]
+    * [[Elven Enclave]]
+    * [[Essoret]]
     * [[Farmers Guild]]
     * [[Guild Headscarf Colors]]
     * [[Magister Orith]]
@@ -140,10 +158,12 @@
     * [[The Assayer]]
     * [[The Concierge]]
     * [[The Recruiter]]
+    * [[Viscarus]]
     * [[Water Guild]]
   * [[Ongoing Plot Threads]]
   * 【Player Characters】
     * [[Alacar Elcanswor]]
+    * [[Arden]]
     * [[Arielle Saintifort]]
     * [[Guiro]]
     * [[HakenSlash]]
@@ -154,20 +174,6 @@
   * [[Sanlow Prequel OneShot]]
   * [[Sanlow Session 1]]
   * [[Sanlow Session 2]]
-</details>
-
-<details><summary> Shellstone Isles </summary>
-
-  * [[Boat Combat Rules]]
-  * 【Locations】
-    * [[Harlock]]
-  * 【NPCs and Factions】
-    * [[Captain Aphra Tadena]]
-    * [[Ember Quint]]
-    * [[Seas the Day]]
-    * [[The Storyteller]]
-  * 【Player Characters】
-  * [[Shellstone Isles Session Prep]]
-  * [[Smuggling in the Shellstone Isles]]
+  * [[Sanlow Session 3]]
 </details>
 

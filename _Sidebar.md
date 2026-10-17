@@ -41,43 +41,40 @@
   * [[Regaining Spell Slots On A Short Rest]]
 </details>
 
-<details><summary> Heist at the Ikean Kingdom </summary>
-
-  * 【GM Notes】
-    * [[Escape the Store Prep - Session 1]]
-    * [[Escape the Store Prep - Session 2]]
-    * [[Ikean Session Prep]]
-    * 【Image Slides】
-    * 【Maps】
-    * [[Music]]
-    * [[Premise]]
-  * [[Ikean Homepage]]
-  * [[Ikean Session 1]]
-  * [[Ikean Session 2]]
-  * [[Ikean Session Negative One and 0]]
-  * 【Items】
-    * [[Ikean Free Three]]
-    * [[Ikean Pencil Blade of Luck]]
-    * [[Ikean Ruler of Measured Focus]]
-    * [[Ikean Twine of Entanglement]]
-  * 【NPCs and Factions】
-    * [[Ashley]]
-    * [[Emperor Ingvar Kamprad]]
-    * [[Ikean Empire]]
-    * [[Lilyhop Gang]]
-    * [[Puppet Bob]]
-    * [[Steele Macgunnson]]
-  * 【Player Characters】
-    * [[Bob (Top Gun Maverick)]]
-    * [[Cookie Monster]]
-    * [[Fin Diesel]]
-    * [[Miss Demeanor]]
-    * [[Wagie]]
-</details>
-
 * [[Home]]
 <details><summary> One-Shots </summary>
 
+  * 【Heist at the Ikean Kingdom】
+    * 【GM Notes】
+      * [[Escape the Store Prep - Session 1]]
+      * [[Escape the Store Prep - Session 2]]
+      * [[Ikean Session Prep]]
+      * 【Image Slides】
+      * 【Maps】
+      * [[Music]]
+      * [[Premise]]
+    * [[Ikean Homepage]]
+    * [[Ikean Session 1]]
+    * [[Ikean Session 2]]
+    * [[Ikean Session Negative One and 0]]
+    * 【Items】
+      * [[Ikean Free Three]]
+      * [[Ikean Pencil Blade of Luck]]
+      * [[Ikean Ruler of Measured Focus]]
+      * [[Ikean Twine of Entanglement]]
+    * 【NPCs and Factions】
+      * [[Ashley]]
+      * [[Emperor Ingvar Kamprad]]
+      * [[Ikean Empire]]
+      * [[Lilyhop Gang]]
+      * [[Puppet Bob]]
+      * [[Steele Macgunnson]]
+    * 【Player Characters】
+      * [[Bob (Top Gun Maverick)]]
+      * [[Cookie Monster]]
+      * [[Fin Diesel]]
+      * [[Miss Demeanor]]
+      * [[Wagie]]
   * [[OneShot Session 3]]
   * 【Shellstone Isles】
     * [[Boat Combat Rules]]

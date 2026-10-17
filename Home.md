@@ -7,9 +7,7 @@ Shortened URL to this repository: [https://bit.ly/dndanaventurewiki](https://bit
 
 1. Chaos Goblins!! 
 	1. [[Goblins Homepage]]
-2. Ikean Two-Shot
-	1. [[Ikean Homepage]]
-3. Sanlow Campaign
+2. Sanlow Campaign
 	1. [[Sanlow Homepage]]
 
 # One-Shots
@@ -18,7 +16,8 @@ Shortened URL to this repository: [https://bit.ly/dndanaventurewiki](https://bit
 2. [[The Battle Royale]]
 3. [[OneShot Session 3]]
 4. [[The Hunt for the Vugdhur]]
-5. [[Smuggling in the Shellstone Isles]]
+5. [[Ikean Homepage]]
+6. [[Smuggling in the Shellstone Isles]]
 
 # New to D&D?
 

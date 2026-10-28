@@ -14,18 +14,18 @@ _Set in the desert city of Sanlow on the continent of [[Bugun]], this sandbox ca
 
 - Britny ([[Veyra]], Drow Rogue)
 - Lucas ([[Arielle Saintifort]], Human Bard)
-- Susanne ([[Arden]], Half Elf Rogue)
+- Suzanne ([[Arden]], Half Elf Rogue)
 - Chad ([[Kaius]], Tiefling Sorcerer)
 - Josue ([[Sombra]], Dragonborn Sorcerer)
 - Bob ([[HakenSlash]], High Elf Fighter)
 
 ## The Story So Far
 
-Our crew is traveling by boat when we hit a storm that suddenly clears. We find ourselves in a desert town by the name of [[Sanlow]]. As we enter the port, we get strange looks, as we're told that no one has entered the city by boat for years, due to [[The Sanlow Curse]].
+Our crew is on a ship to rescue the King's son when we suddently hit a storm that, just as quickly, clears. We find ourselves in a desert town by the name of [[Sanlow]]. As we enter the port, we get strange looks, as we're told that no one has entered the city by boat for years, due to [[The Sanlow Curse]].
 
-We quickly learn that the city is run by various guilds, notably the [[Water Guild]], who have a monopoly on water in the city. Each person in town wears a [[Headscarf]] corresponding to their guild (see [[Guild Headscarf Colors]]). We're also forced to buy Water Guild approved canteens, which cost 1 gold to refill daily.
+We quickly learn that the city is run by various guilds, notably the [[Water Guild]], who have a monopoly on water in the city, having made it punishable by death to cast "Create Water" if they are not in the guild. Each person in town also wears a [[Headscarf]] corresponding to their guild (see [[Guild Headscarf Colors]]). We're forced to buy Water Guild approved canteens, which cost 1 gold to refill daily.
 
-We join up with the group known as the [[Obsidian Compact]], who seek "Justice Beyond All Things" in the city, and do this through assigning us missions with one of 3 goals:
+We join a group known as the [[Obsidian Compact]], who seek "Justice Beyond All Things", their motto, and do this by assigning us missions with one of three goals:
 
 1. Investigating issues
 2. Protecting (a person or item)
@@ -41,7 +41,7 @@ There are 3 rules to the Obsidian Compact:
 
 Break these rules and we will be "scattered".
 
-While we're doing jobs for the Obsidian Compact, we're also investigating the city's history, as there's something going on - things haven't always been like this with the guilds. And we're still trying to figure out a way to break the curse...
+While we're doing jobs for the Obsidian Compact, we're also investigating the city's history, as there's something strange going on - things haven't always been like this with the guilds. And we're still trying to figure out a way to break the curse...
 
 ## Session Notes
 

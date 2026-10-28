@@ -5,13 +5,13 @@ Players:
 - Bob
 - Lucas
 - Josue
-- Susanne
+- Suzanne
 
 # Synopsis
 
 > Our heroes visit the Elven Enclave where they learn from the elder that the enclave was started around 150 years ago from a group of 10 orphaned elves. The elves also get their water from the Water Guild and [[The Sanlow Curse]] has been around as long as the elder can remember, at least 180 years.
 > The crew then travel out to the farms of [[Tilford]] for their quest - to investigate a series of attacks on the crops and livestock of the farms. The players battle a group of Kobolds at night, then follow the tracks out to a canyon and defeat a series of Drake Guards, by having Sombra persuade 2 of the guards to attack the other 4.
-> The party then finds a hatching blue dragon [[Viscarus]], who demands that they join him as minions or die. The party attacks, and eventually finds victory through a Fireball + Cutting Words combo. However the dragons mentions something along the lines of, "Don't bother running for the sea when you're tired of this place. There's something in the sea, but it's hotter than me."
+> The party then finds a hatching blue dragon [[Viscarus]], who demands that they join him as minions or die. The party attacks, and eventually finds victory through a Fireball + Cutting Words combo. However, the dragons mentions something along the lines of, "Don't bother running for the sea when you're tired of this place. There's something in the sea, but it's hotter than me."
 > The party gather some loot (see list below) and return to Sanlow, but notice something is wrong. The driver looks over and casually mentions "it happens" as the party looks over and sees a flame of fire, burning at the port...   
 
 

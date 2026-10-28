@@ -1,4 +1,4 @@
-**Veyra** (Pronounced VEY-rah) is a Drow Soulknife Rogue. She is played by Britny.
+**Veyra** (Pronounced VEE-rah) is a Drow Soulknife Rogue. She is played by Britny.
 
 As a Soulknife Rogue, Veyra wields psyonic blades and can conjure them at will.
 

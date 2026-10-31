@@ -1,0 +1,1 @@
+A magical cloak, formerly owned by [[Sula]]

@@ -1,2 +1,4 @@
 - No one has used the port in years and we can't leave by boat
-- [[Essoret]] confirms that the curse has existed for over 180 years
+- The curse has been around between 180 - 400 years
+	- [[Essoret]] confirms that the curse has existed for over 180 years
+	- [[Sula]] confirms that the curse is less than 400 years

@@ -1,0 +1,4 @@
+- Viscarus's Wand
+- A wand in the shape of an upside down question mark. Has leather straps on the curve part of the question mark, intended to be held there.
+- Can cast fire magic but with mishaps
+- From the *Griffin's Saddlebag* source book

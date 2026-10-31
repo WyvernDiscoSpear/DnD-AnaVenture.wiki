@@ -105,26 +105,30 @@
   * [[The Hunt for the Vugdhur]]
 </details>
 
-<details open><summary> Sanlow Campaign </summary>
+<details><summary> Sanlow Campaign </summary>
 
   * 【Artifacts and Items】
     * [[Amulets of the Water Guild]]
     * [[Arielle's Hammered Dulcimer]]
+    * [[Binding Spell]]
     * [[False Protect Trinket]]
     * [[Headscarf]]
+    * [[Mysterious Golden Ingot with Inscriptions]]
     * [[Preying Mantis Gourd of Water]]
+    * [[Ring of Fire Resistance]]
+    * [[Staff of Magic Missile]]
     * [[Stormmark]]
+    * [[Sula's Magical Cloak]]
+    * [[Sula's Magical Ring]]
     * [[The Sanlow Curse]]
-    * [[Viscarus's Magical Garnet Ring]]
-    * [[Viscarus's Scimitar]]
-    * [[Viscarus's Wand]]
-  * 【Historic Events】
-    * [[Veyra's Vision]]
+    * [[Wavecutter]]
+    * [[Wond of Fireballs]]
   * 【Locations】
     * [[Bugun]]
     * [[Deep Cut]]
     * [[Feat Row]]
     * [[Heritage]]
+    * [[Ironhollow]]
     * [[Providence]]
     * [[Sanlow]]
     * [[Shawnee]]
@@ -133,6 +137,9 @@
     * [[Tilford]]
     * [[Torrencia]]
     * [[Westbury]]
+  * 【Lore】
+    * [[The Harbor Fires]]
+    * [[Veyra's Vision]]
   * 【NPCs and Factions】
     * [[Agustin Saintifort]]
     * [[Baja Syndicate]]
@@ -151,6 +158,7 @@
     * [[Preying Mantis-like Bugs]]
     * [[Prime Minister of Sanlow]]
     * [[Rizah]]
+    * [[Sula]]
     * [[Telvin]]
     * [[The Assayer]]
     * [[The Concierge]]
@@ -162,9 +170,11 @@
     * [[Alacar Elcanswor]]
     * [[Arden]]
     * [[Arielle Saintifort]]
+    * [[Eva]]
     * [[Guiro]]
     * [[HakenSlash]]
     * [[Kaius]]
+    * [[Sir Archibald de Monclair]]
     * [[Sombra]]
     * [[Veyra]]
   * [[Sanlow Homepage]]
@@ -172,5 +182,6 @@
   * [[Sanlow Session 1]]
   * [[Sanlow Session 2]]
   * [[Sanlow Session 3]]
+  * [[Sanlow Session 4]]
 </details>
 

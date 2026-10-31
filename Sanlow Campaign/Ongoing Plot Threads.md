@@ -1,14 +1,8 @@
-# Immediate To-Dos
+# Immediate Goals
 
-- Divvy up the loot:
-	- 250 gold (for the party)
-	- [[Viscarus's Magical Garnet Ring]]
-	- [[Viscarus's Wand]]
-	- [[Viscarus's Scimitar]]
-	- Dragon tooth - crafted in to necklaces for the party
-	- dragon head - taken to mount on the wall of the Sanctuary
-	- dragon scales - to be used for upgrading Hakenslash's armor
-- Investigate the fires at the harbor
+- Divvy up and determine the effects of
+	- [[Sula's Magical Ring]]
+	- [[Sula's Magical Cloak]]
 
 # Short-Term Goals
 
@@ -16,6 +10,8 @@
 - Follow up on what happened to [[Rizah]]
 - Learn more about the history of Sanlow in [[Heritage]]
 - Return to the [[Elven Enclave]] to play them a song on [[Arielle's Hammered Dulcimer]]
+- Investigate the [[The Harbor Fires]]
+- Investigate the [[Mysterious Golden Ingot with Inscriptions]]
 
 # Long-Term Goals
 
@@ -24,3 +20,4 @@
 	- Check in on our boat's repairs
 - End the [[The Sanlow Curse]]
 - What is the history of Sanlow? Was there previously water? See [[Veyra's Vision]]
+- Find the other water spirits, like [[Sula]]

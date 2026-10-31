@@ -1,0 +1,3 @@
+- The Harbor burns occasionally (just over the water). It doesn't damage the port.
+- People are nonchalant about it; it's like a fireworks display to them.
+- It seems to be tied to some unknown event

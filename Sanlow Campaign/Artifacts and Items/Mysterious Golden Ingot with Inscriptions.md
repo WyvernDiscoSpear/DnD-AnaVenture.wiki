@@ -1,0 +1,3 @@
+- An ingot that was held by Derek Sanwalker outside of Ironhollow
+- It has strange inscription, the same as [[Wavecutter]]
+- it is a non-magic item

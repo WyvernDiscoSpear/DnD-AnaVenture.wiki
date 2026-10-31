@@ -1,0 +1,3 @@
+- Originally carried by the Kobolds.
+- Owned by Sombra
+- Has 3 charges and regains some charges at dawn

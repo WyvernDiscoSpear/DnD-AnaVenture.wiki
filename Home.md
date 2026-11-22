@@ -18,6 +18,7 @@ Shortened URL to this repository: [https://bit.ly/dndanaventurewiki](https://bit
 4. [[The Hunt for the Vugdhur]]
 5. [[Ikean Homepage]]
 6. [[Smuggling in the Shellstone Isles]]
+7. [[The Battle Royale II]]
 
 # New to D&D?
 

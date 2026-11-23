@@ -1,0 +1,3 @@
+- She has silver hair
+- She came to "find the others"(?)
+- She is 270 years old

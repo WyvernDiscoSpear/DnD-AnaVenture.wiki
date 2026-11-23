@@ -1,3 +1,4 @@
 - A scimitar with runes we've never seen before
+	- Text: "The harbor stays open"
 - A +1 scimitar that also can cast water waves to push enemies
 - From the *Griffin's Saddlebag* source book

@@ -1,3 +1,5 @@
 - A hammered dulcimer previously owned by the [[Elven Enclave]]
 - It has not been played for many years and is missing strings
 - Has been restrung by Arielle
+- Arielle plays [[Arielle's Hammered Dulcimer]] and hears singing harmonizing from it. 
+	- There's text inside that reads "Made in the year 452 of the Golden Reign", in the same script as [[Wavecutter]]

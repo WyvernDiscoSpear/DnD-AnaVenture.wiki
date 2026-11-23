@@ -8,8 +8,13 @@
 
 - Investigate where the [[Preying Mantis Gourd of Water]] comes from
 - Follow up on what happened to [[Rizah]]
-- Learn more about the history of Sanlow in [[Heritage]]
-- Return to the [[Elven Enclave]] to play them a song on [[Arielle's Hammered Dulcimer]]
+- ~~Learn more about the history of Sanlow in [[Heritage]]~~
+	- Investigate why the transport guild recently sent a shipment of oil to the light house, when it hasn't been used recently
+- Return to the [[Elven Enclave]] 
+	- to play them a song on [[Arielle's Hammered Dulcimer]]
+	- to check upon [[The Blue Elf]]
+		- Why was she being sealed behind the wall?
+		- Who was commanding them to do this?
 - Investigate the [[The Harbor Fires]]
 - Investigate the [[Mysterious Golden Ingot with Inscriptions]]
 

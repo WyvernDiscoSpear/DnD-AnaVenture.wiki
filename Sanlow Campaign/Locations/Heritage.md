@@ -1,1 +1,2 @@
-**Heritage** is a quarter in Sanlow that contains some history information.
+- **Heritage** is a quarter in Sanlow that contains some history information.
+- Has a strong smell of camel.

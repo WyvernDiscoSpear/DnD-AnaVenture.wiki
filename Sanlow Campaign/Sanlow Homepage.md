@@ -21,6 +21,7 @@ _Set in the desert city of Sanlow on the continent of [[Bugun]], this sandbox ca
 	- ([[Eva]], Human Ranger)
 - Josue ([[Sombra]], Dragonborn Sorcerer)
 - Bob ([[HakenSlash]], High Elf Fighter)
+- John (Dirk, Human Cleric)
 
 ## The Story So Far
 
@@ -59,3 +60,4 @@ And of course, we're still trying to figure out a way to break the curse...
 3. [[Sanlow Session 2]]
 4. [[Sanlow Session 3]]
 5. [[Sanlow Session 4]]
+6. [[Sanlow Session 5]]

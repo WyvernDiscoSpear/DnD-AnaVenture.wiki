@@ -54,6 +54,7 @@ The party gather some loot (see list below) and return to Sanlow, but notice som
 		- [[Staff of Magic Missile]]
 	- Pieces of fused sand look like a [[Stormmark]]
 	- Kobold said something like "Storm is coming" when they died
+	- Took the [[Kobold Leader's Staff]]
 - Investigating where they came from 
 	- Following a canyon
 	- wires at knee height - alarm trap - disarmed

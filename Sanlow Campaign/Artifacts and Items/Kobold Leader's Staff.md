@@ -1,0 +1,2 @@
+- This is a magical item that requires attunement.
+- This is a wand of Magic Missile

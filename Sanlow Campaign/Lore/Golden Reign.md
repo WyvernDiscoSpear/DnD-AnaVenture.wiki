@@ -1,0 +1,3 @@
+- The older date system (year) in Sanlow. 
+- not sure yet how this maps to the [[Gilded Year]] system.
+- 

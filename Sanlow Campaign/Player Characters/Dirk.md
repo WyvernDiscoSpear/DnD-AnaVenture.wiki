@@ -1,0 +1,1 @@
+Dirk is a human cleric, played by John

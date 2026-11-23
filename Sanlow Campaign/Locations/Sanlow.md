@@ -7,6 +7,8 @@
 
 - People tell time using sand in an hourglass, but there's also some sundials too
 
+- Sanlow _does_ exist on the Material Plane
+
 
 # The Water Line
 - is a line to get water
